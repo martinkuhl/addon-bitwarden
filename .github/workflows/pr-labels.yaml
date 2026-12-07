@@ -3,13 +3,15 @@ name: PR Labels
 
 # yamllint disable-line rule:truthy
 on:
-  pull_request_target:
+  pull_request:
     types:
       - opened
       - labeled
       - unlabeled
       - synchronize
 
+permissions: {}
+
 jobs:
   workflows:
-    uses: martinkuhl/ha-workflows/.github/workflows/pr-labels.yaml@096d273db0b1ace1a644e54496db6be832c41179 # main
+    uses: martinkuhl/ha-workflows/.github/workflows/pr-labels.yaml@9f1517e98539b9c50ddc5ad1783c0bf41443db4d # main

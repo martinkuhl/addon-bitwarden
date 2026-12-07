@@ -6,12 +6,21 @@ on:
   release:
     types:
       - published
-  #workflow_run:
-  #  workflows: ["CI"]
-  #  branches: [main]
-  #  types:
-  #    - completed
+
+permissions: {}
 
 jobs:
-  workflows:
-    uses: martinkuhl/ha-workflows/.github/workflows/addon-deploy.yaml@096d273db0b1ace1a644e54496db6be832c41179 # main
+  ci:
+    permissions:
+      actions: read
+      contents: read
+      packages: read
+      security-events: write
+    uses: martinkuhl/ha-workflows/.github/workflows/app-ci.yaml@9f1517e98539b9c50ddc5ad1783c0bf41443db4d # main
+
+  deploy:
+    needs: ci
+    permissions:
+      contents: read
+      packages: write
+    uses: martinkuhl/ha-workflows/.github/workflows/app-deploy.yaml@9f1517e98539b9c50ddc5ad1783c0bf41443db4d # main
