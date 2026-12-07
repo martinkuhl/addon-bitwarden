@@ -28,6 +28,6 @@ configuration:
     name: Additional environment variables
     description: >-
       A list of additional environment variables to set within the
-      add-on container. Useful for advanced configuration.   
+      add-on container. Useful for advanced configuration.
 network:
   7277/tcp: Web interface
