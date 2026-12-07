@@ -9,4 +9,4 @@ on:
 
 jobs:
   workflows:
-    uses: martinkuhl/ha-workflows/.github/workflows/labels.yaml@096d273db0b1ace1a644e54496db6be832c41179 # main
+    uses: martinkuhl/ha-workflows/.github/workflows/labels.yaml@0e05a3b9f0f50a1040d30feed6a68f0c5adc73a9 # main
