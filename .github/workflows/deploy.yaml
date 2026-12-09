@@ -16,7 +16,7 @@ jobs:
       contents: read
       packages: read
       security-events: write
-    uses: martinkuhl/ha-workflows/.github/workflows/app-ci.yaml@3b1225cd9e11e59b10f59b487b8869de9b66ce67 # main
+    uses: martinkuhl/ha-workflows/.github/workflows/app-ci.yaml@47731ca5e13af1828059911556b9fdadc55e7a48 # main
     with:
       # config.yaml carries the release version, community mode wants "dev".
       community: false
@@ -47,7 +47,7 @@ jobs:
     permissions:
       contents: read
       packages: write
-    uses: martinkuhl/ha-workflows/.github/workflows/app-deploy.yaml@3b1225cd9e11e59b10f59b487b8869de9b66ce67 # main
+    uses: martinkuhl/ha-workflows/.github/workflows/app-deploy.yaml@47731ca5e13af1828059911556b9fdadc55e7a48 # main
 
   publish:
     name: Publish to ha-repository

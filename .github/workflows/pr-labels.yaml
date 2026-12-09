@@ -14,4 +14,4 @@ permissions: {}
 
 jobs:
   workflows:
-    uses: martinkuhl/ha-workflows/.github/workflows/pr-labels.yaml@3b1225cd9e11e59b10f59b487b8869de9b66ce67 # main
+    uses: martinkuhl/ha-workflows/.github/workflows/pr-labels.yaml@47731ca5e13af1828059911556b9fdadc55e7a48 # main
