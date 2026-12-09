@@ -67,8 +67,8 @@ SOFTWARE.
 [commits-shield]: https://img.shields.io/github/commit-activity/y/martinkuhl/addon-bitwarden.svg
 [commits]: https://github.com/martinkuhl/addon-bitwarden/commits/main
 [docs]: https://github.com/martinkuhl/addon-bitwarden/blob/main/bitwarden/DOCS.md
-[github-actions-shield]: https://github.com/martinkuhl/addon-bitwarden/workflows/CI/badge.svg
-[github-actions]: https://github.com/martinkuhl/addon-bitwarden/actions
+[github-actions-shield]: https://github.com/martinkuhl/addon-bitwarden/actions/workflows/ci.yaml/badge.svg?branch=main
+[github-actions]: https://github.com/martinkuhl/addon-bitwarden/actions/workflows/ci.yaml?query=branch%3Amain
 [issue]: https://github.com/martinkuhl/addon-bitwarden/issues
 [license-shield]: https://img.shields.io/github/license/martinkuhl/addon-bitwarden.svg
 [maintenance-shield]: https://img.shields.io/maintenance/yes/2026.svg
