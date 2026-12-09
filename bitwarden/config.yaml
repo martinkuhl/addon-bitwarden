@@ -1,6 +1,6 @@
 ---
-name: Vaultwarden (Bitwarden)
-version: dev
+name: Vaultwarden (Bitwarden) (Forked)
+version: "1.37.5.1"
 slug: bitwarden
 description: Open source password management solution
 url: https://github.com/martinkuhl/addon-bitwarden
@@ -29,3 +29,4 @@ schema:
   env_vars:
     - name: match(^[A-Za-z0-9_]+$)
       value: str?
+image: ghcr.io/martinkuhl/bitwarden/{arch}

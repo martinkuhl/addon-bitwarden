@@ -18,9 +18,44 @@ jobs:
       security-events: write
     uses: martinkuhl/ha-workflows/.github/workflows/app-ci.yaml@9f1517e98539b9c50ddc5ad1783c0bf41443db4d # main
 
+  check:
+    name: Check version
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: ⤵️ Check out code from GitHub
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: 🔍 Release tag matches the config.yaml version
+        env:
+          TAG_NAME: ${{ github.event.release.tag_name }}
+        run: |
+          tag="${TAG_NAME#v}"
+          configured="$(sed -n 's/^version: *//p' bitwarden/config.yaml | tr -d "\"' ")"
+          if [ "$tag" != "$configured" ]; then
+            echo "Release tag $tag does not match bitwarden/config.yaml version $configured" >&2
+            exit 1
+          fi
+
   deploy:
-    needs: ci
+    needs: [ci, check]
     permissions:
       contents: read
       packages: write
     uses: martinkuhl/ha-workflows/.github/workflows/app-deploy.yaml@9f1517e98539b9c50ddc5ad1783c0bf41443db4d # main
+
+  publish:
+    name: Publish to ha-repository
+    needs: deploy
+    runs-on: ubuntu-latest
+    permissions: {}
+    steps:
+      - name: 📢 Notify ha-repository
+        uses: peter-evans/repository-dispatch@28959ce8df70de7be546dd1250a005dd32156697 # v4.0.1
+        with:
+          token: ${{ secrets.HA_REPOSITORY_TOKEN }}
+          repository: martinkuhl/ha-repository
+          event-type: update
+          client-payload: '{"app": "bitwarden", "version": "${{ github.event.release.tag_name }}"}'

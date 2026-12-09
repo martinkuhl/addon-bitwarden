@@ -1,4 +1,4 @@
-# Home Assistant Community Add-on: Vaultwarden (Bitwarden) (Forked)
+# Home Assistant App: Vaultwarden (Bitwarden) (Forked)
 
 Bitwarden is an open-source password manager that can store sensitive
 information such as website credentials in an encrypted vault.
@@ -157,7 +157,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 [addon-badge]: https://my.home-assistant.io/badges/supervisor_addon.svg
-[addon]: https://my.home-assistant.io/redirect/supervisor_addon/?addon=a0d7b954_bitwarden&repository_url=https%3A%2F%2Fgithub.com%2FMartinKuhl%2Fha-repository
+[addon]: https://my.home-assistant.io/redirect/supervisor_addon/?addon=dccb9d21_bitwarden&repository_url=https%3A%2F%2Fgithub.com%2FMartinKuhl%2Fha-repository
 [releases]: https://github.com/MartinKuhl/addon-bitwarden/releases
 [semver]: https://semver.org/spec/v2.0.0.html
 [vaultwarden]: https://github.com/dani-garcia/vaultwarden

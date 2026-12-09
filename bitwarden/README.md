@@ -1,4 +1,4 @@
-# Home Assistant Community Add-on: Vaultwarden (Bitwarden) (Forked)
+# Home Assistant App: Vaultwarden (Bitwarden) (Forked)
 
 [![GitHub Release][releases-shield]][releases]
 ![Project Stage][project-stage-shield]
@@ -30,7 +30,13 @@ under attack every day. Security breaches occur and your passwords are stolen.
 When you reuse the same passwords everywhere hackers can easily access your
 email, bank, and other important accounts. USE A PASSWORD MANAGER!
 
+[:books: Read the full add-on documentation][docs]
+
 ![Bitwarden Preview][screenshot]
+
+## Authors & contributors
+
+The original setup of this repository is by [Franck Nijhof][frenck].
 
 [aarch64-shield]: https://img.shields.io/badge/aarch64-yes-green.svg
 [amd64-shield]: https://img.shields.io/badge/amd64-yes-green.svg
@@ -47,8 +53,5 @@ email, bank, and other important accounts. USE A PASSWORD MANAGER!
 [releases]: https://github.com/MartinKuhl/addon-bitwarden/releases
 [repository]: https://github.com/MartinKuhl/ha-repository
 [vaultwarden]: https://github.com/dani-garcia/vaultwarden
+[screenshot]: https://github.com/MartinKuhl/addon-bitwarden/raw/main/images/screenshot.png
 [frenck]: https://github.com/frenck
-
-[release]: {{ repo }}/tree/{{ version }}
-[screenshot]: {{ repo }}/raw/main/images/screenshot.png
-
